@@ -1,0 +1,4 @@
+import React from 'react';
+import {Card,CardMedia,CardContent,Typography,Button,Stack,CardActions} from '@mui/material';
+import {Link} from 'react-router-dom';
+export default function MealCard({meal,saved,onToggle}){return <Card variant="outlined" sx={{height:'100%',display:'flex',flexDirection:'column'}}><CardMedia component="img" height="170" image={meal.strMealThumb} alt={meal.strMeal} loading="lazy"/><CardContent sx={{flexGrow:1}}><Typography variant="h6" component="h2">{meal.strMeal}</Typography><Typography color="text.secondary">{meal.strCategory||'Recipe'} {meal.strArea?` · ${meal.strArea}`:''}</Typography></CardContent><CardActions sx={{flexWrap:'wrap'}}><Button component={Link} to={'/recipe/'+meal.idMeal}>View recipe</Button><Button onClick={()=>onToggle(meal)} aria-pressed={saved}>{saved?'♥ Saved':'♡ Save'}</Button></CardActions></Card>}

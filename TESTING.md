@@ -1,0 +1,11 @@
+# Verification checklist
+- Run npm install and npm run dev.
+- Search chicken; search one letter to see validation; search a nonsense term to see empty state.
+- Open a recipe, save it, visit Favourites, reload, remove it.
+- Toggle dark mode and reload.
+- Test Chrome at 390 px, check no horizontal scrolling.
+- Disable network and search; verify error and retry after reconnecting.
+- Run npm run build and npm run preview; inspect manifest and service worker in Chrome Application tab; test installation and offline shell.
+- Deploy to HTTPS, capture screenshots, update README live URL.
+- Make genuine commits as you review, test and improve the project; do not fabricate historical commits.
+- Write the required 2–3 page PDF with screenshots, code explanations, API, PWA limitation, reflection and accurate AI disclosure. Confirm the instructor permits generated starter code.
